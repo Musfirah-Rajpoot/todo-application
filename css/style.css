@@ -16,3 +16,10 @@ input, select, button { padding: 10px; border: 1px solid #c9c2e0; border-radius:
 .high { background: #ef4444; }
 .completed .title { text-decoration: line-through; color: #8a8496; }
 footer { text-align: center; margin-top: 20px; color: #6b6480; }
+
+@media (max-width: 640px) {
+  body { padding: 12px; }
+  header h1 { font-size: 28px; }
+  .add-task form { flex-direction: column; }
+  .task-list li { flex-wrap: wrap; }
+}
