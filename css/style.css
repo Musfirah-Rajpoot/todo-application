@@ -1,0 +1,18 @@
+* { box-sizing: border-box; margin: 0; padding: 0; font-family: Arial, sans-serif; }
+body { background: #f3f0ff; color: #2b2440; padding: 24px; }
+header { text-align: center; margin-bottom: 24px; }
+header h1 { color: #6d28d9; font-size: 36px; }
+main { max-width: 900px; margin: 0 auto; background: #ffffff; padding: 24px; border-radius: 14px; }
+.add-task form { display: flex; gap: 10px; margin: 14px 0 20px; }
+input, select, button { padding: 10px; border: 1px solid #c9c2e0; border-radius: 8px; }
+.add-task button, .filters .active { background: #6d28d9; color: #ffffff; border: none; }
+.filters { display: flex; gap: 10px; margin-bottom: 18px; }
+.task-list ul { list-style: none; }
+.task-list li { display: flex; align-items: center; gap: 12px; padding: 12px; border-bottom: 1px solid #e5e0f5; }
+.title { flex: 1; }
+.priority { padding: 4px 10px; border-radius: 20px; color: #ffffff; font-size: 13px; }
+.low { background: #22c55e; }
+.medium { background: #f59e0b; }
+.high { background: #ef4444; }
+.completed .title { text-decoration: line-through; color: #8a8496; }
+footer { text-align: center; margin-top: 20px; color: #6b6480; }
