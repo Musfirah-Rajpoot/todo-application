@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Daily Tasks</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <h1>My Daily Tasks</h1>
+    <p>Organize and track your daily tasks easily.</p>
+  </header>
+
+  <main>
+    <section class="add-task">
+      <h2>Add New Task</h2>
+      <form>
+        <input type="text" placeholder="Enter task title">
+        <input type="date">
+        <select>
+          <option>Low</option>
+          <option>Medium</option>
+          <option>High</option>
+        </select>
+        <button type="submit">Add Task</button>
+      </form>
+    </section>
+
+    <section class="filters">
+      <button class="active">All</button>
+      <button>Active</button>
+      <button>Completed</button>
+    </section>
+
+    <section class="task-list">
+      <ul>
+        <li>
+          <input type="checkbox">
+          <span class="title">Complete HTML assignment</span>
+          <span class="priority high">High</span>
+          <span class="date">28 Dec 2026</span>
+          <button>Edit</button><button>Delete</button>
+        </li>
+        <li>
+          <input type="checkbox">
+          <span class="title">Revise CSS Flexbox</span>
+          <span class="priority medium">Medium</span>
+          <span class="date">29 Dec 2026</span>
+          <button>Edit</button><button>Delete</button>
+        </li>
+        <li class="completed">
+          <input type="checkbox" checked>
+          <span class="title">Watch Git tutorial</span>
+          <span class="priority low">Low</span>
+          <span class="date">27 Dec 2026</span>
+          <button>Edit</button><button>Delete</button>
+        </li>
+        <li>
+          <input type="checkbox">
+          <span class="title">Practice JavaScript basics</span>
+          <span class="priority high">High</span>
+          <span class="date">30 Dec 2026</span>
+          <button>Edit</button><button>Delete</button>
+        </li>
+        <li class="completed">
+          <input type="checkbox" checked>
+          <span class="title">Create GitHub account</span>
+          <span class="priority medium">Medium</span>
+          <span class="date">26 Dec 2026</span>
+          <button>Edit</button><button>Delete</button>
+        </li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    <p>My Daily Tasks - Todo Application</p>
+  </footer>
+</body>
+</html>
